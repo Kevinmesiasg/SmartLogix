@@ -1,0 +1,33 @@
+SmartLogix - Repositorios GitHub
+
+Repositorio principal:
+- URL: https://github.com/Kevinmesiasg/SmartLogix.git
+- Propósito: documentación general, docker-compose y guías de ejecución.
+
+Repositorio Frontend:
+- URL: https://github.com/Kevinmesiasg/SmartLogix-Frontend.git
+- Propósito: aplicación React/Vite, vistas de catálogo, carrito, órdenes y administración.
+
+Repositorio API Gateway:
+- URL: https://github.com/Kevinmesiasg/SmartLogix-API-Gateway.git
+- Propósito: punto de entrada REST y enrutamiento hacia microservicios.
+
+Repositorio Discovery Service:
+- URL: https://github.com/Kevinmesiasg/SmartLogix-Discovery-Service.git
+- Propósito: registro y descubrimiento de servicios con Eureka.
+
+Repositorio Auth Service:
+- URL: https://github.com/Kevinmesiasg/SmartLogix-Auth-Service.git
+- Propósito: autenticación, registro, JWT, usuarios y puntos.
+
+Repositorio Inventory Service:
+- URL: https://github.com/Kevinmesiasg/SmartLogix-Inventory-Service.git
+- Propósito: inventario, productos, stock y reservas.
+
+Repositorio Order Service:
+- URL: https://github.com/Kevinmesiasg/SmartLogix-Order-Service.git
+- Propósito: creación, consulta y gestión de órdenes.
+
+Repositorio Shipment Service:
+- URL: https://github.com/Kevinmesiasg/SmartLogix-Shipment-Service.git
+- Propósito: creación y seguimiento de envíos.
